@@ -1,0 +1,179 @@
+{
+  "name": "solo-0076-occlusion-draft",
+  "product_title": "零件消隐描线台",
+  "project_shape": "fullstack",
+  "modules": [
+    {
+      "id": "internal/draft/camera.go",
+      "path": "internal/draft/camera.go",
+      "symbols": [
+        "createCamera"
+      ]
+    },
+    {
+      "id": "internal/draft/clip.go",
+      "path": "internal/draft/clip.go",
+      "symbols": [
+        "inside"
+      ]
+    },
+    {
+      "id": "internal/draft/compose.go",
+      "path": "internal/draft/compose.go",
+      "symbols": [
+        "compose"
+      ]
+    },
+    {
+      "id": "internal/draft/depth.go",
+      "path": "internal/draft/depth.go",
+      "symbols": [
+        "inFront"
+      ]
+    },
+    {
+      "id": "internal/draft/features.go",
+      "path": "internal/draft/features.go",
+      "symbols": [
+        "classify"
+      ]
+    },
+    {
+      "id": "internal/draft/render.go",
+      "path": "internal/draft/render.go",
+      "symbols": [
+        "Render"
+      ]
+    },
+    {
+      "id": "internal/draft/svg.go",
+      "path": "internal/draft/svg.go",
+      "symbols": [
+        "svg"
+      ]
+    },
+    {
+      "id": "internal/draft/topology.go",
+      "path": "internal/draft/topology.go",
+      "symbols": [
+        "topology"
+      ]
+    },
+    {
+      "id": "internal/draft/validate.go",
+      "path": "internal/draft/validate.go",
+      "symbols": [
+        "validate"
+      ]
+    },
+    {
+      "id": "internal/draft/visibility.go",
+      "path": "internal/draft/visibility.go",
+      "symbols": [
+        "occluders"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "camera",
+      "name": "按正交视向生成线图",
+      "entry": "切换视向或编辑输入",
+      "success": "相同几何按选定坐标系重新投影",
+      "failure": "零轴与平行上方向被拒绝",
+      "verification": "./build/workbench -check camera",
+      "steps": [
+        "internal/draft/validate.go (validate)",
+        "internal/draft/camera.go (createCamera)",
+        "internal/draft/render.go (Render)"
+      ],
+      "module_ids": [
+        "internal/draft/validate.go",
+        "internal/draft/camera.go",
+        "internal/draft/render.go"
+      ]
+    },
+    {
+      "id": "topology",
+      "name": "校验面与边关联",
+      "entry": "导入三角网格",
+      "success": "建立有序网格拓扑后提取边界与折边",
+      "failure": "非流形、退化或越界索引会失败",
+      "verification": "./build/workbench -check topology",
+      "steps": [
+        "internal/draft/validate.go (validate)",
+        "internal/draft/topology.go (topology)",
+        "internal/draft/features.go (classify)"
+      ],
+      "module_ids": [
+        "internal/draft/validate.go",
+        "internal/draft/topology.go",
+        "internal/draft/features.go"
+      ]
+    },
+    {
+      "id": "coplanar",
+      "name": "剔除内部三角化对角线",
+      "entry": "查看平直面轮廓",
+      "success": "共面共享对角不在导出边中",
+      "failure": "把每条三角边都描出来时会出现虚假工程线",
+      "verification": "./build/workbench -check coplanar",
+      "steps": [
+        "internal/draft/topology.go (topology)",
+        "internal/draft/features.go (classify)",
+        "internal/draft/render.go (Render)"
+      ],
+      "module_ids": [
+        "internal/draft/topology.go",
+        "internal/draft/features.go",
+        "internal/draft/render.go"
+      ]
+    },
+    {
+      "id": "depth",
+      "name": "离散遮挡证据与连续边段",
+      "entry": "检查后景底边的显隐",
+      "success": "背景底边只在深度落后的局部被遮挡",
+      "failure": "把整条边视作原子会抹掉两段可见端",
+      "verification": "./build/workbench -check depth",
+      "steps": [
+        "internal/draft/clip.go (inside)",
+        "internal/draft/depth.go (inFront)",
+        "internal/draft/visibility.go (occluders)",
+        "internal/draft/compose.go (compose)"
+      ],
+      "module_ids": [
+        "internal/draft/clip.go",
+        "internal/draft/depth.go",
+        "internal/draft/visibility.go",
+        "internal/draft/compose.go"
+      ]
+    },
+    {
+      "id": "layer",
+      "name": "导出完整或纯可见 SVG",
+      "entry": "切换隐藏线并下载",
+      "success": "纯可见版无隐藏组，证据仍可单独下载",
+      "failure": "层切换不会篡改分段或隐藏面归属",
+      "verification": "./build/workbench -check layer",
+      "steps": [
+        "internal/draft/compose.go (compose)",
+        "internal/draft/svg.go (svg)",
+        "internal/draft/render.go (Render)"
+      ],
+      "module_ids": [
+        "internal/draft/compose.go",
+        "internal/draft/svg.go",
+        "internal/draft/render.go"
+      ]
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "topology",
+      "orthographic_projection",
+      "continuous_depth_comparison",
+      "vector_export"
+    ]
+  }
+}

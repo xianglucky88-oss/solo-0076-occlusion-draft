@@ -1,0 +1,38 @@
+{
+  "project_shape": "fullstack",
+  "language": "Go + JavaScript",
+  "runtime": "Go >=1.23 and a modern browser",
+  "platforms": [
+    "linux"
+  ],
+  "source_extensions": [
+    ".go",
+    ".js"
+  ],
+  "testing": "deferred",
+  "build_command": "mkdir -p build && CGO_ENABLED=0 go build -o build/workbench ./cmd/workbench",
+  "start_command": "./build/workbench -addr 127.0.0.1:8080",
+  "default_port": 8080,
+  "workflow_checks": [
+    {
+      "workflow_id": "camera",
+      "command": "./build/workbench -check camera"
+    },
+    {
+      "workflow_id": "topology",
+      "command": "./build/workbench -check topology"
+    },
+    {
+      "workflow_id": "coplanar",
+      "command": "./build/workbench -check coplanar"
+    },
+    {
+      "workflow_id": "depth",
+      "command": "./build/workbench -check depth"
+    },
+    {
+      "workflow_id": "layer",
+      "command": "./build/workbench -check layer"
+    }
+  ]
+}

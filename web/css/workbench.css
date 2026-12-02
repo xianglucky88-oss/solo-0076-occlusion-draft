@@ -1,0 +1,13 @@
+:root { --accent:#205a92; --line:#c6ccd4; --error:#9e2321; color:#142c44; background:#ecf1f6; }
+body { padding:1.2rem clamp(1rem,3vw,3rem); }
+header { border-bottom:2px solid #173553; padding-bottom:1rem; display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+h1 { margin:0; font-size:clamp(1.5rem,3vw,2.35rem); font-family:ui-serif,Georgia,serif; }
+main { display:grid; grid-template-columns:minmax(0,1fr) minmax(18rem,26rem); gap:1.6rem; padding-top:1.4rem; }
+figure { align-self:start; padding:1rem; background:#faf8f0; border:1px solid var(--line); box-shadow:0 .6rem 1.6rem #1735531b; }
+img { display:block; width:100%; aspect-ratio:3/2; }
+figcaption { border-top:1px solid var(--line); padding:.6rem .2rem 0; font-variant-numeric:tabular-nums; }
+button,select { padding:.4rem .6rem; border:1px solid var(--line); background:#fbfcfd; color:inherit; border-radius:.25rem; }
+#evidence { max-height:19rem; margin-block:.75rem; }
+section label, .import { display:block; margin:.55rem 0; }
+#status { margin-block:.7rem; }
+@media(max-width:850px) { main { grid-template-columns:1fr; } header { align-items:start; flex-direction:column; } }

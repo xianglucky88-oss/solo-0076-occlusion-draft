@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零件消隐描线台</title>
+<link rel="stylesheet" href="/css/core.css">
+<link rel="stylesheet" href="/css/workbench.css">
+<script type="module" src="/js/main.js"></script>
+</head>
+<body class="tool"><header><h1>零件消隐描线台</h1><div class="actions"><button id="svg">导出线图 SVG</button><button id="json">导出遮挡证据</button></div></header><main><figure><img id="preview" alt="由网格生成的正交消隐线图"><figcaption id="counts"></figcaption></figure><section><div class="actions"><label>视向 <select id="view"><option value="original">项目视向</option><option value="front">正视</option><option value="side">侧视</option><option value="top">俯视</option><option value="axon">轴测</option></select></label><label><input id="hidden" type="checkbox" checked>显示隐藏线</label></div><h2>边段证据</h2><label>顶点边 <select id="edge"><option value="all">全部边</option></select></label><div id="evidence" class="scroll"></div><div class="actions"><button id="sample" type="button">打开演示</button><button id="compute" type="button">重新计算</button></div>
+<label class="import">导入项目 <input id="upload" type="file" accept=".json,application/json"></label>
+<details class="controls"><summary>编辑项目 JSON</summary><textarea id="source" aria-label="项目 JSON" spellcheck="false"></textarea></details>
+<output id="status" aria-live="polite"></output></section></main></body>
+</html>
