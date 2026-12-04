@@ -9,7 +9,12 @@ import (
 const endpoint = "/api/occlusion-draft"
 
 func Routes() webkit.Routes {
-	return webkit.Routes{Path: endpoint, BodyLimit: 512 << 10, Sample: func() any { return sample() }, Work: render, Checks: checks()}
+	return webkit.Routes{
+		Path: endpoint, BodyLimit: 512 << 10,
+		Sample:            func() any { return sample() },
+		SamplePerspective: func() any { return perspectiveSample() },
+		Work:              render, Checks: checks(),
+	}
 }
 func render(w http.ResponseWriter, r *http.Request) {
 	var input draft.Input

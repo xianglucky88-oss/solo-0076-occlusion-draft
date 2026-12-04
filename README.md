@@ -19,7 +19,15 @@ mkdir -p build && CGO_ENABLED=0 go build -o build/workbench ./cmd/workbench
 
 项目 JSON 包含 `vertices`（三维坐标）、`triangles`（三个从 0 开始的顶点索引）、`view`（朝向观察者的轴向）、`up`（纸面上方向）及 `crease`（折角门限，单位为度）。
 
-通过 `GET /api/occlusion-draft/sample` 获取内置项目 JSON。将同结构的 JSON 提交到 `POST /api/occlusion-draft` 可得到工作流结果或可读错误。服务默认仅监听本机。浏览器前端使用 HTML、CSS 和原生 JavaScript 模块。
+近距离检修另支持透视字段（均为可选，提供 `eye` 即启用透视，否则保持正交）：
+
+- `eye`：实际眼位（原点也是合法眼位）；
+- `focal`：焦距，必须为正；
+- `near`：正的最近绘图距离，落在该距离以内的原边部分不出图。
+
+透视下折边仍按原网格夹角、轮廓仍按原相邻面朝眼侧判断；跨近面的遮挡面只用界外剩余实体区域，近裁新边与计算对角线不当工程边。每段保留起止点在未裁三维原边上的位置比例，图上端点是这些原边位置的真实透视投影。遮挡按从眼位到原边位置的射线是否先碰到非邻接面决定，同深接触不挡。可在界面勾选“启用透视”并载入透视检修样例。
+
+通过 `GET /api/occlusion-draft/sample` 获取内置正交项目 JSON、`GET /api/occlusion-draft/perspective-sample` 获取透视检修样例。将同结构的 JSON 提交到 `POST /api/occlusion-draft` 可得到工作流结果或可读错误。服务默认仅监听本机。浏览器前端使用 HTML、CSS 和原生 JavaScript 模块。
 
 ## 运行检查
 

@@ -2,9 +2,14 @@ package draft
 
 import "slices"
 
-func compose(edge meshEdge, kind Feature, a, b vertex, covers []cover) []Segment {
+// compose 按遮挡覆盖把一条工程边切成显隐恒定的子段。
+//
+// project 给定原边参数 t 返回该三维原边位置的真实投影；透视下不能用屏幕
+// 线性插值，否则端点会偏离实际投影。所有 From/To 都是未裁三维原边上的位置
+// 比例，A/B 是这两个原边位置投影到纸面的实际坐标。
+func compose(e meshEdge, kind Feature, t0, t1 float64, project func(float64) Point, covers []cover) []Segment {
 	all := make([]float64, 0, 2+2*len(covers))
-	all = append(all, 0, 1)
+	all = append(all, t0, t1)
 	for _, c := range covers {
 		all = append(all, c.span.lo, c.span.hi)
 	}
@@ -16,9 +21,12 @@ func compose(edge meshEdge, kind Feature, a, b vertex, covers []cover) []Segment
 		if len(segments) > 0 && slices.Equal(segments[len(segments)-1].BlockedBy, blocked) {
 			last := &segments[len(segments)-1]
 			last.To = u
-			last.B = mix(a.p, b.p, u)
+			last.B = project(u)
 		} else {
-			segments = append(segments, Segment{Edge: edge.key, Feature: kind, From: t, To: u, A: mix(a.p, b.p, t), B: mix(a.p, b.p, u), BlockedBy: blocked})
+			segments = append(segments, Segment{
+				Edge: e.key, Feature: kind, From: t, To: u,
+				A: project(t), B: project(u), BlockedBy: blocked,
+			})
 		}
 	}
 	return segments

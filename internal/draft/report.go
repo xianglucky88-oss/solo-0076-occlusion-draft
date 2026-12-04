@@ -14,6 +14,7 @@ type Report struct {
 	Visible    int       `json:"visible"`
 	Hidden     int       `json:"hidden"`
 	Skipped    int       `json:"skipped"`
+	Mode       string    `json:"mode,omitempty"`
 	SVG        string    `json:"svg"`
 	VisibleSVG string    `json:"visible_svg"`
 }

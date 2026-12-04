@@ -6,7 +6,18 @@
 
 项目 JSON 包含 `vertices`（三维坐标）、`triangles`（三个从 0 开始的顶点索引）、`view`（朝向观察者的轴向）、`up`（纸面上方向）及 `crease`（折角门限，单位为度）。
 
-选一个正交视向，查看线图、显隐计数和单边证据。隐藏层的开关同时作用于预览与 SVG 下载。另可下载全部子段证据，包括所属原始边与覆盖面。
+近距离检修可在正交之外另给透视参数：`eye`（实际眼位，提供即启用透视，原点也是合法眼位）、`focal`（焦距，正数）、`near`（正的最近绘图距离）。缺省 `eye` 时沿用原正交投影。
+
+选一个正交视向或透视眼位，查看线图、显隐计数和单边证据。隐藏层的开关同时作用于预览与 SVG 下载。另可下载全部子段证据，包括所属原始边与覆盖面。
+
+## 透视计算规则
+
+- 折边仍按原网格相邻面的三维法线夹角判断，轮廓按原相邻面的朝眼侧（法向与视线点积）判断，与投影方式无关。
+- 每条原边先按最近绘图距离做三维近裁：落在 `near` 以内的部分不出图；跨近面的边保留其在未裁三维原边上的起止参数比例，图上端点必须是这两个原边位置的真实透视投影（不做屏幕线性插值）。
+- 候选遮挡三角面同样先近裁，只用界外剩余的凸多边形实体区域；近裁产生的边或为计算新添的对角线只用于遮挡，绝不成为工程边。
+- 投影包含在透视深度倒数 `q=1/z` 空间求半平面交集（屏幕边函数关于 `q` 线性），把区间映回原边参数。
+- 遮挡按从眼位到原边位置的射线是否先碰到非邻接面决定：射线参数 `s∈(0,1)` 才遮挡，同深接触（`s` 贴 0 或 1）不挡。已有的源遮挡面索引追查保持可用。
+
 
 ## 计算规则
 
@@ -16,6 +27,7 @@
 
 | 工作流 | 操作 | 成功表现 | 异常或反例 | 检查名 |
 | --- | --- | --- | --- | --- |
+| 按透视眼位生成近检修图 | 填入眼位/朝向/纸面上方/焦距/最近距离 | 透视显隐矢量，近面内原边不出图，端点为真实投影 | 零/负焦距或最近距离、几何落在眼后被拒绝 | `perspective` |
 | 按正交视向生成线图 | 切换视向或编辑输入 | 相同几何按选定坐标系重新投影 | 零轴与平行上方向被拒绝 | `camera` |
 | 校验面与边关联 | 导入三角网格 | 建立有序网格拓扑后提取边界与折边 | 非流形、退化或越界索引会失败 | `topology` |
 | 剔除内部三角化对角线 | 查看平直面轮廓 | 共面共享对角不在导出边中 | 把每条三角边都描出来时会出现虚假工程线 | `coplanar` |
@@ -26,16 +38,18 @@
 
 `cmd/workbench` 启动进程。`internal/webkit` 负责 HTTP 协议、请求大小限制和检查入口。`internal/product` 负责 JSON 输入、调用领域逻辑和输出。`web/js` 负责表单、图形或播放控件和导出交互。
 
-- `internal/draft/camera.go` 提供 `createCamera`。
+- `internal/draft/camera.go` 提供 `createCamera` 与 `createPerspectiveCamera`。
 - `internal/draft/clip.go` 提供 `inside`。
+- `internal/draft/nearclip.go` 提供透视三维近裁 `clipEdge`、`clipPolygon`。
+- `internal/draft/perspective.go` 提供透视凸多边形半平面求交 `convexInside`。
 - `internal/draft/compose.go` 提供 `compose`。
-- `internal/draft/depth.go` 提供 `inFront`。
+- `internal/draft/depth.go` 提供正交 `inFront` 与透视射线 `rayInFront`。
 - `internal/draft/features.go` 提供 `classify`。
 - `internal/draft/render.go` 提供 `Render`。
 - `internal/draft/svg.go` 提供 `svg`。
 - `internal/draft/topology.go` 提供 `topology`。
 - `internal/draft/validate.go` 提供 `validate`。
-- `internal/draft/visibility.go` 提供 `occluders`。
+- `internal/draft/visibility.go` 提供 `occluders` 与 `perspectiveOccluders`。
 
 ## 验证
 

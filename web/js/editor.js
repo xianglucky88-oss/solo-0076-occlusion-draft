@@ -10,8 +10,10 @@ let active = false;
 let input;
 let derived;
 
-export function boot(path, render, options = value => value) {
+export function boot(path, render, options = value => value, config = {}) {
     const api = client(path);
+    const sampleLoader = config.sample || api.sample;
+    const onLoaded = config.onLoaded || (() => {});
     async function process(work, replace) {
         if (active) return;
         active = true;
@@ -23,7 +25,10 @@ export function boot(path, render, options = value => value) {
             const output = await api.run(payload);
             input = next;
             derived = output;
-            if (replace) editor.value = JSON.stringify(next);
+            if (replace) {
+                editor.value = JSON.stringify(next);
+                onLoaded(next);
+            }
             render(output, payload);
             report('计算完成');
         } catch (error) {
@@ -39,7 +44,9 @@ export function boot(path, render, options = value => value) {
         catch { throw new Error('请检查项目 JSON 格式'); }
     }, false);
     toggle.addEventListener('click', recompute);
-    document.querySelector('#sample').addEventListener('click', () => process(api.sample, true));
+    const loadSample = () => process(sampleLoader, true);
+    const loadInput = input => process(() => input, true);
+    document.querySelector('#sample').addEventListener('click', loadSample);
     upload.addEventListener('change', () => {
         const file = upload.files[0];
         upload.value = '';
@@ -51,5 +58,5 @@ export function boot(path, render, options = value => value) {
         }, true);
     });
     process(api.sample, true);
-    return { recompute, current: () => input, output: () => derived };
+    return { recompute, loadSample, loadInput, current: () => input, output: () => derived };
 }

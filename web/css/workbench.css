@@ -8,6 +8,11 @@ img { display:block; width:100%; aspect-ratio:3/2; }
 figcaption { border-top:1px solid var(--line); padding:.6rem .2rem 0; font-variant-numeric:tabular-nums; }
 button,select { padding:.4rem .6rem; border:1px solid var(--line); background:#fbfcfd; color:inherit; border-radius:.25rem; }
 #evidence { max-height:19rem; margin-block:.75rem; }
+#perspective-panel fieldset { border:1px solid var(--line); border-radius:.35rem; margin:.55rem 0; }
+#perspective-panel fieldset[disabled] { opacity:.55; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:.5rem; }
+.grid2 { display:grid; grid-template-columns:repeat(2,1fr); gap:.5rem; margin-top:.5rem; }
+#perspective-panel input[type=number] { width:100%; }
 section label, .import { display:block; margin:.55rem 0; }
 #status { margin-block:.7rem; }
 @media(max-width:850px) { main { grid-template-columns:1fr; } header { align-items:start; flex-direction:column; } }
