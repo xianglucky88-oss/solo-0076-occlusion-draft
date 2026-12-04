@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171.0" height="185.2" viewBox="0 0 171.0 185.2" font-family="Noto Sans CJK SC, WenQuanYi Zen Hei, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="22" font-size="16" font-weight="bold" fill="#222">机罩检查线稿（斜平行投影；按最先截住观察线的表面归因）</text>
+<line x1="84.34" y1="145.19" x2="51.05" y2="97.37" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="51.05" y1="97.37" x2="87.66" y2="74.00" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.66" y1="74.00" x2="120.95" y2="121.81" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="120.95" y1="121.81" x2="84.34" y2="145.19" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="84.89" y1="121.81" x2="73.80" y2="105.87" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="84.89" y1="121.81" x2="77.12" y2="110.66" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="73.80" y1="105.87" x2="87.11" y2="97.37" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="77.12" y1="110.66" x2="87.11" y2="104.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="97.37" x2="98.20" y2="113.31" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="104.28" x2="94.88" y2="115.44" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="98.20" y1="113.31" x2="84.89" y2="121.81" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="94.88" y1="115.44" x2="84.89" y2="121.81" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="84.89" y1="121.81" x2="84.89" y2="121.81" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="73.80" y1="105.87" x2="77.12" y2="110.66" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="97.37" x2="87.11" y2="104.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="98.20" y1="113.31" x2="94.88" y2="115.44" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="96.28" x2="87.11" y2="104.37" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="104.37" x2="87.11" y2="105.10" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="96.28" x2="92.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="96.28" x2="87.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="105.10" x2="87.73" y2="105.10" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.73" y1="105.10" x2="92.11" y2="105.10" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="105.10" x2="87.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="92.11" y1="96.28" x2="92.11" y2="105.10" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="92.11" y1="96.28" x2="92.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="92.11" y1="105.10" x2="92.11" y2="111.53" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="92.11" y1="111.53" x2="92.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="112.28" x2="87.11" y2="104.19" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="104.19" x2="87.11" y2="103.46" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="112.28" x2="92.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="112.28" x2="87.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="103.46" x2="92.11" y2="103.46" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="103.46" x2="87.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="92.11" y1="112.28" x2="92.11" y2="111.36" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="92.11" y1="111.36" x2="92.11" y2="103.46" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="92.11" y1="112.28" x2="92.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="92.11" y1="103.46" x2="92.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="87.11" y1="112.28" x2="92.11" y2="112.28" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="87.11" y1="96.28" x2="92.11" y2="96.28" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<line x1="126.49" y1="121.15" x2="126.49" y2="121.15" stroke="#666666" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="126.49" y1="121.15" x2="130.99" y2="113.35" stroke="#666666" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="126.49" y1="121.15" x2="121.99" y2="113.35" stroke="#666666" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="87.11" y1="104.28" x2="88.78" y2="96.28" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="12 5 3 5" stroke-linecap="round"/>
+<line x1="88.78" y1="96.28" x2="89.61" y2="92.33" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<path d="M 87.11 97.28 L 94.11 104.28 L 87.11 111.28 L 80.11 104.28 Z" fill="white" stroke="#7d3c98" stroke-width="1.8"/>
+<text x="97.11" y="112.28" font-size="12" fill="#7d3c98" text-anchor="start">擦角 H1-BC2（零长度）</text>
+<text x="127.05" y="118.49" font-size="12" fill="#666666" text-anchor="start">观察方向 v</text>
+<line x1="40.00" y1="139.59" x2="54.00" y2="139.59" stroke="#111111" stroke-width="2.0" stroke-linecap="round"/>
+<text x="58.00" y="135.59" font-size="12" fill="#333" text-anchor="start">可见孔缘/实体边（实线）</text>
+<line x1="40.00" y1="132.59" x2="54.00" y2="132.59" stroke="#8a6d3b" stroke-width="1.6" stroke-dasharray="10 6" stroke-linecap="round"/>
+<text x="58.00" y="128.59" font-size="12" fill="#333" text-anchor="start">被板面挡的原边区段</text>
+<line x1="40.00" y1="125.59" x2="54.00" y2="125.59" stroke="#1f5fbf" stroke-width="1.6" stroke-dasharray="9 5" stroke-linecap="round"/>
+<text x="58.00" y="121.59" font-size="12" fill="#333" text-anchor="start">被孔壁挡的原边区段/内壁折线</text>
+<line x1="40.00" y1="118.59" x2="54.00" y2="118.59" stroke="#c0392b" stroke-width="1.8" stroke-dasharray="12 5 3 5" stroke-linecap="round"/>
+<text x="58.00" y="114.59" font-size="12" fill="#333" text-anchor="start">被板外零件（支架）挡</text>
+<line x1="40.00" y1="111.59" x2="54.00" y2="111.59" stroke="#1e8449" stroke-width="2.2" stroke-linecap="round"/>
+<text x="58.00" y="107.59" font-size="12" fill="#333" text-anchor="start">背件边可见段（本样本无正长度可见段）</text>
+<line x1="40.00" y1="104.59" x2="54.00" y2="104.59" stroke="#7d3c98" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/>
+<text x="58.00" y="100.59" font-size="12" fill="#333" text-anchor="start">擦角点（仅零长度接触，不通视）</text>
+</svg>
