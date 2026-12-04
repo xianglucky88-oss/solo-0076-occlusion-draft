@@ -1,0 +1,3052 @@
+{
+  "scene": "small-plate",
+  "angle_range_deg": [
+    2.0,
+    22.0
+  ],
+  "nominal_angle_deg": 12.0,
+  "summary": {
+    "segment_counts": {
+      "stable": 22,
+      "unstable": 6,
+      "never-line": 15
+    },
+    "zero_width_pinch_count": 4
+  },
+  "cross_check_failures": [],
+  "svg_path": "/workspace/interval_stability/out/small-plate.svg",
+  "edges": [
+    {
+      "body": "主体",
+      "edge": [
+        0,
+        1
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          -0.6,
+          -1.5
+        ],
+        [
+          1.0,
+          -0.6,
+          -1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                12.7712
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.58689,
+              -1.5
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        0,
+        3
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          -0.6,
+          -1.5
+        ],
+        [
+          -1.0,
+          0.6,
+          -1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.20791,
+              -1.5
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        0,
+        4
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          -0.6,
+          -1.5
+        ],
+        [
+          -1.0,
+          -0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.37898,
+              -0.0
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        1,
+        2
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          -0.6,
+          -1.5
+        ],
+        [
+          1.0,
+          0.6,
+          -1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.20791,
+              -1.5
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        1,
+        5
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          -0.6,
+          -1.5
+        ],
+        [
+          1.0,
+          -0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            0.37667
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.18833,
+            "paper_xy": [
+              -0.7948,
+              -0.935
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        },
+        {
+          "u_range": [
+            0.37667,
+            0.38624
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": {
+            "redraw_visible": {
+              "theta_deg": 18.3284,
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "band_deg": [
+                14.6568,
+                22.0
+              ],
+              "paper_xy": [
+                -0.88402,
+                -0.35563
+              ]
+            },
+            "redraw_hidden": {
+              "theta_deg": 7.3856,
+              "occluders": [
+                "小挡板"
+              ],
+              "band_deg": [
+                2.0,
+                12.7712
+              ],
+              "paper_xy": [
+                -0.72357,
+                -0.35563
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.38146,
+            "paper_xy": [
+              -0.7948,
+              -0.35563
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "小挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.38624,
+            0.40079
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": {
+            "redraw_visible": {
+              "theta_deg": 18.3284,
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "band_deg": [
+                14.6568,
+                22.0
+              ],
+              "paper_xy": [
+                -0.88402,
+                -0.31944
+              ]
+            },
+            "redraw_hidden": {
+              "theta_deg": 7.3856,
+              "occluders": [
+                "小挡板"
+              ],
+              "band_deg": [
+                2.0,
+                12.7712
+              ],
+              "paper_xy": [
+                -0.72357,
+                -0.31944
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.39352,
+            "paper_xy": [
+              -0.7948,
+              -0.31944
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "小挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.40079,
+            0.67667
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "小挡板"
+              ]
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": {
+            "redraw_visible": {
+              "theta_deg": 18.3284,
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "band_deg": [
+                14.6568,
+                22.0
+              ],
+              "paper_xy": [
+                -0.88402,
+                0.11619
+              ]
+            },
+            "redraw_hidden": {
+              "theta_deg": 7.3856,
+              "occluders": [
+                "小挡板"
+              ],
+              "band_deg": [
+                2.0,
+                12.7712
+              ],
+              "paper_xy": [
+                -0.72357,
+                0.11619
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.53873,
+            "paper_xy": [
+              -0.7948,
+              0.11619
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "小挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.67667,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.83833,
+            "paper_xy": [
+              -0.7948,
+              1.015
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": [
+        {
+          "u": 0.37667,
+          "theta_deg": 12.7712,
+          "kind": "zero-width"
+        },
+        {
+          "u": 0.37667,
+          "theta_deg": 14.6568,
+          "kind": "zero-width"
+        },
+        {
+          "u": 0.67667,
+          "theta_deg": 12.7712,
+          "kind": "zero-width"
+        },
+        {
+          "u": 0.67667,
+          "theta_deg": 14.6568,
+          "kind": "zero-width"
+        }
+      ]
+    },
+    {
+      "body": "主体",
+      "edge": [
+        2,
+        3
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          0.6,
+          -1.5
+        ],
+        [
+          -1.0,
+          0.6,
+          -1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.58689,
+              -1.5
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        2,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          0.6,
+          -1.5
+        ],
+        [
+          1.0,
+          0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            0.1815
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "宽挡板"
+              ]
+            }
+          ],
+          "witness": {
+            "redraw_hidden": {
+              "theta_deg": 12.0,
+              "occluders": [
+                "宽挡板"
+              ],
+              "band_deg": [
+                2.0,
+                22.0
+              ],
+              "paper_xy": [
+                0.37898,
+                -1.22774
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.09075,
+            "paper_xy": [
+              0.37898,
+              -1.22774
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "宽挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.1815,
+            0.18302
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "宽挡板"
+              ]
+            }
+          ],
+          "witness": {
+            "redraw_hidden": {
+              "theta_deg": 12.0,
+              "occluders": [
+                "宽挡板"
+              ],
+              "band_deg": [
+                2.0,
+                22.0
+              ],
+              "paper_xy": [
+                0.37898,
+                -0.95321
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.18226,
+            "paper_xy": [
+              0.37898,
+              -0.95321
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "宽挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.18302,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "fold",
+              "state_cn": "折边实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.59151,
+            "paper_xy": [
+              0.37898,
+              0.27453
+            ],
+            "state": "fold",
+            "state_cn": "折边实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        3,
+        7
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          0.6,
+          -1.5
+        ],
+        [
+          -1.0,
+          0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            0.21187
+          ],
+          "class": "unstable",
+          "class_cn": "不稳定-不可交印",
+          "subtype": "occluded",
+          "subtype_cn": "前景遮挡",
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "hidden",
+              "state_cn": "隐藏(前景遮挡)",
+              "occluders": [
+                "宽挡板"
+              ]
+            }
+          ],
+          "witness": {
+            "redraw_hidden": {
+              "theta_deg": 12.0,
+              "occluders": [
+                "宽挡板"
+              ],
+              "band_deg": [
+                2.0,
+                22.0
+              ],
+              "paper_xy": [
+                0.7948,
+                -1.18219
+              ]
+            }
+          },
+          "nominal": {
+            "u": 0.10594,
+            "paper_xy": [
+              0.7948,
+              -1.18219
+            ],
+            "state": "hidden",
+            "state_cn": "隐藏(前景遮挡)",
+            "occluders": [
+              "宽挡板"
+            ]
+          }
+        },
+        {
+          "u_range": [
+            0.21187,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.60594,
+            "paper_xy": [
+              0.7948,
+              0.31781
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        4,
+        5
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          -0.6,
+          1.5
+        ],
+        [
+          1.0,
+          -0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                12.7712
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.58689,
+              1.5
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        4,
+        7
+      ],
+      "world_endpoints": [
+        [
+          -1.0,
+          -0.6,
+          1.5
+        ],
+        [
+          -1.0,
+          0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.20791,
+              1.5
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        5,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          -0.6,
+          1.5
+        ],
+        [
+          1.0,
+          0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.20791,
+              1.5
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "主体",
+      "edge": [
+        6,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.0,
+          0.6,
+          1.5
+        ],
+        [
+          -1.0,
+          0.6,
+          1.5
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.58689,
+              1.5
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        0,
+        1
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.67,
+          -0.37
+        ],
+        [
+          1.75,
+          -0.67,
+          -0.37
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -1.00881,
+              -0.37
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        0,
+        3
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.67,
+          -0.37
+        ],
+        [
+          1.65,
+          -0.43000000000000005,
+          -0.37
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                14.6568
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.88104,
+              -0.37
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        0,
+        4
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.67,
+          -0.37
+        ],
+        [
+          1.65,
+          -0.67,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.99841,
+              0.08
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        1,
+        2
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.67,
+          -0.37
+        ],
+        [
+          1.75,
+          -0.43000000000000005,
+          -0.37
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.90183,
+              -0.37
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        1,
+        5
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.67,
+          -0.37
+        ],
+        [
+          1.75,
+          -0.67,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -1.0192,
+              0.08
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        2,
+        3
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.43000000000000005,
+          -0.37
+        ],
+        [
+          1.65,
+          -0.43000000000000005,
+          -0.37
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.77405,
+              -0.37
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        2,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.43000000000000005,
+          -0.37
+        ],
+        [
+          1.75,
+          -0.43000000000000005,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "fold",
+              "state_cn": "折边实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                12.7712
+              ],
+              "state": "fold",
+              "state_cn": "折边实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                22.0
+              ],
+              "state": "fold",
+              "state_cn": "折边实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.78445,
+              0.08
+            ],
+            "state": "fold",
+            "state_cn": "折边实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        3,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.43000000000000005,
+          -0.37
+        ],
+        [
+          1.65,
+          -0.43000000000000005,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.6705
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.76366,
+              0.08
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        4,
+        5
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.67,
+          0.53
+        ],
+        [
+          1.75,
+          -0.67,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -1.00881,
+              0.53
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        4,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.65,
+          -0.67,
+          0.53
+        ],
+        [
+          1.65,
+          -0.43000000000000005,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.6705
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                14.6568
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.88104,
+              0.53
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        5,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.67,
+          0.53
+        ],
+        [
+          1.75,
+          -0.43000000000000005,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.90183,
+              0.53
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "小挡板",
+      "edge": [
+        6,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.75,
+          -0.43000000000000005,
+          0.53
+        ],
+        [
+          1.65,
+          -0.43000000000000005,
+          0.53
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                3.5374
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.5374,
+                3.6705
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                3.6705,
+                12.7712
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                12.7712,
+                14.6568
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                14.6568,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.77405,
+              0.53
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        0,
+        1
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          0.20000000000000018,
+          -1.475
+        ],
+        [
+          1.6,
+          0.20000000000000018,
+          -1.475
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.12663,
+              -1.475
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        0,
+        3
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          0.20000000000000018,
+          -1.475
+        ],
+        [
+          1.5,
+          2.5,
+          -1.475
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              1.00863,
+              -1.475
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        0,
+        4
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          0.20000000000000018,
+          -1.475
+        ],
+        [
+          1.5,
+          0.20000000000000018,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.11624,
+              -1.2
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        1,
+        2
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          0.20000000000000018,
+          -1.475
+        ],
+        [
+          1.6,
+          2.5,
+          -1.475
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.1027
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.98784,
+              -1.475
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        1,
+        5
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          0.20000000000000018,
+          -1.475
+        ],
+        [
+          1.6,
+          0.20000000000000018,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.1027
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.13703,
+              -1.2
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        2,
+        3
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          2.5,
+          -1.475
+        ],
+        [
+          1.5,
+          2.5,
+          -1.475
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              2.12311,
+              -1.475
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        2,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          2.5,
+          -1.475
+        ],
+        [
+          1.6,
+          2.5,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "fold",
+              "state_cn": "折边实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              2.11271,
+              -1.2
+            ],
+            "state": "fold",
+            "state_cn": "折边实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        3,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          2.5,
+          -1.475
+        ],
+        [
+          1.5,
+          2.5,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              2.1335,
+              -1.2
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        4,
+        5
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          0.20000000000000018,
+          -0.9249999999999999
+        ],
+        [
+          1.6,
+          0.20000000000000018,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.1027
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              -0.12663,
+              -0.925
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        4,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.5,
+          0.20000000000000018,
+          -0.9249999999999999
+        ],
+        [
+          1.5,
+          2.5,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "never-line",
+          "class_cn": "始终不入线",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.7447
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.7447,
+                22.0
+              ],
+              "state": "off",
+              "state_cn": "不入线(自遮挡)",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              1.00863,
+              -0.925
+            ],
+            "state": "off",
+            "state_cn": "不入线(自遮挡)",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        5,
+        6
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          0.20000000000000018,
+          -0.9249999999999999
+        ],
+        [
+          1.6,
+          2.5,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                17.1027
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            },
+            {
+              "theta_deg": [
+                17.1027,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              0.98784,
+              -0.925
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    },
+    {
+      "body": "宽挡板",
+      "edge": [
+        6,
+        7
+      ],
+      "world_endpoints": [
+        [
+          1.6,
+          2.5,
+          -0.9249999999999999
+        ],
+        [
+          1.5,
+          2.5,
+          -0.9249999999999999
+        ]
+      ],
+      "face_event_angles_deg": [],
+      "nominal_angle_deg": 12.0,
+      "segments": [
+        {
+          "u_range": [
+            0.0,
+            1.0
+          ],
+          "class": "stable",
+          "class_cn": "稳定-可交印",
+          "subtype": null,
+          "subtype_cn": null,
+          "state_bands": [
+            {
+              "theta_deg": [
+                2.0,
+                22.0
+              ],
+              "state": "contour",
+              "state_cn": "轮廓实线",
+              "occluders": []
+            }
+          ],
+          "witness": null,
+          "nominal": {
+            "u": 0.5,
+            "paper_xy": [
+              2.12311,
+              -0.925
+            ],
+            "state": "contour",
+            "state_cn": "轮廓实线",
+            "occluders": []
+          }
+        }
+      ],
+      "zero_width_pinches": []
+    }
+  ]
+}
