@@ -33,6 +33,10 @@
     {
       "workflow_id": "layer",
       "command": "./build/workbench -check layer"
+    },
+    {
+      "workflow_id": "cleanline",
+      "command": "./build/workbench -check cleanline"
     }
   ]
 }

@@ -21,6 +21,10 @@ mkdir -p build && CGO_ENABLED=0 go build -o build/workbench ./cmd/workbench
 
 通过 `GET /api/occlusion-draft/sample` 获取内置项目 JSON。将同结构的 JSON 提交到 `POST /api/occlusion-draft` 可得到工作流结果或可读错误。服务默认仅监听本机。浏览器前端使用 HTML、CSS 和原生 JavaScript 模块。
 
+## 清线印样
+
+工单 JSON 包含 `input`（项目）与 `order`：`scale`（纸面比例）、`min_stroke`（最短笔段，纸面长度）、`terminals`（二至六个源顶点索引）。提交到 `POST /api/occlusion-draft/cleanline` 得到清线印样：达到最短长度的笔段全部保留，例外保留的短段让指定顶点在同一可见线网内连通且额外保留总长最小；纸面交叉、被遮挡端点与隐藏缝隙都不算接通，接不通时指出被隔开的指定顶点并保留清线前的图。`GET /api/occlusion-draft/cleanline/sample` 获取内置工单。
+
 ## 运行检查
 
 ```sh

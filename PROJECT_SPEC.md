@@ -12,6 +12,10 @@
 
 按拓扑识别轮廓、开边与折边。对每条投影边先求与候选三角形的二维交区间，再在相同参数上比较深度。剔除邻接面自遮挡，输出分段及覆盖面索引。投影退化为一点的边单独计数。
 
+## 清线印样
+
+工单给纸面比例、最短笔段和二至六个源顶点。原边上连续可见的部分合起来按一笔量纸面长度，原边上的隐藏间隙要断开。达到最短长度的笔段全部保留；其余短段只留让指定顶点在同一可见线网中连通的一组，取额外保留总长度最小的，同长时按原边编号与原边上的起止顺序，在第一次不同的笔段处取保留它的结果。不同原边只能在共同的源顶点真正接上；纸面交叉、顶到被遮挡的端点、隔着隐藏缝隙都不算连上。出图列出能点回原边的例外保留短段；候选短段全用上仍接不通时，指出被隔开的指定顶点并保留清线前的图。
+
 ## 工作流
 
 | 工作流 | 操作 | 成功表现 | 异常或反例 | 检查名 |
@@ -21,17 +25,21 @@
 | 剔除内部三角化对角线 | 查看平直面轮廓 | 共面共享对角不在导出边中 | 把每条三角边都描出来时会出现虚假工程线 | `coplanar` |
 | 离散遮挡证据与连续边段 | 检查后景底边的显隐 | 背景底边只在深度落后的局部被遮挡 | 把整条边视作原子会抹掉两段可见端 | `depth` |
 | 导出完整或纯可见 SVG | 切换隐藏线并下载 | 纯可见版无隐藏组，证据仍可单独下载 | 层切换不会篡改分段或隐藏面归属 | `layer` |
+| 出清线印样 | 提交比例、最短笔段与源顶点工单 | 长笔段全保留，例外短段以最小总长连通指定顶点，平局按序取保留 | 纸面交叉、遮挡端点与隐藏缝隙不算接通；接不通则指出被隔开顶点并保留原图 | `cleanline` |
 
 ## 模块与边界
 
 `cmd/workbench` 启动进程。`internal/webkit` 负责 HTTP 协议、请求大小限制和检查入口。`internal/product` 负责 JSON 输入、调用领域逻辑和输出。`web/js` 负责表单、图形或播放控件和导出交互。
 
 - `internal/draft/camera.go` 提供 `createCamera`。
+- `internal/draft/cleanline.go` 提供 `Cleanline`。
+- `internal/draft/cleansvg.go` 提供 `cleanSVG`。
 - `internal/draft/clip.go` 提供 `inside`。
 - `internal/draft/compose.go` 提供 `compose`。
 - `internal/draft/depth.go` 提供 `inFront`。
 - `internal/draft/features.go` 提供 `classify`。
 - `internal/draft/render.go` 提供 `Render`。
+- `internal/draft/steiner.go` 提供 `steiner`。
 - `internal/draft/svg.go` 提供 `svg`。
 - `internal/draft/topology.go` 提供 `topology`。
 - `internal/draft/validate.go` 提供 `validate`。

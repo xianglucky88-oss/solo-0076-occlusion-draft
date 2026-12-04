@@ -61,5 +61,6 @@ func checks() map[string]webkit.Check {
 			in.Triangles = append(in.Triangles, draft.Triangle{3, 5, 0})
 			return p.Call("POST", endpoint, in, nil, 422)
 		},
+		"cleanline": cleanlineCheck,
 	}
 }

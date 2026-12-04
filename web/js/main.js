@@ -3,6 +3,7 @@ import { views } from './views.js';
 import { display } from './canvas.js';
 import { showEvidence } from './evidence.js';
 import { save } from './file.js';
+import { wireCleanline } from './cleanline.js';
 const view = document.querySelector('#view');
 const edge = document.querySelector('#edge');
 const hidden = document.querySelector('#hidden');
@@ -31,3 +32,4 @@ document.querySelector('#svg').addEventListener('click',() => {
 document.querySelector('#json').addEventListener('click',() => {
     if (result) save('消隐证据.json',JSON.stringify(result.segments,null,2));
 });
+wireCleanline(work.recompute);

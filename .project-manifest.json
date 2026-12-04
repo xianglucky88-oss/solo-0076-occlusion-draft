@@ -11,6 +11,20 @@
       ]
     },
     {
+      "id": "internal/draft/cleanline.go",
+      "path": "internal/draft/cleanline.go",
+      "symbols": [
+        "Cleanline"
+      ]
+    },
+    {
+      "id": "internal/draft/cleansvg.go",
+      "path": "internal/draft/cleansvg.go",
+      "symbols": [
+        "cleanSVG"
+      ]
+    },
+    {
       "id": "internal/draft/clip.go",
       "path": "internal/draft/clip.go",
       "symbols": [
@@ -43,6 +57,13 @@
       "path": "internal/draft/render.go",
       "symbols": [
         "Render"
+      ]
+    },
+    {
+      "id": "internal/draft/steiner.go",
+      "path": "internal/draft/steiner.go",
+      "symbols": [
+        "steiner"
       ]
     },
     {
@@ -165,6 +186,26 @@
         "internal/draft/compose.go",
         "internal/draft/svg.go",
         "internal/draft/render.go"
+      ]
+    },
+    {
+      "id": "cleanline",
+      "name": "出清线印样",
+      "entry": "提交比例、最短笔段与源顶点工单",
+      "success": "长笔段全保留，例外短段以最小总长连通指定顶点，平局按序取保留",
+      "failure": "纸面交叉、遮挡端点与隐藏缝隙不算接通；接不通则指出被隔开顶点并保留原图",
+      "verification": "./build/workbench -check cleanline",
+      "steps": [
+        "internal/draft/render.go (Render)",
+        "internal/draft/cleanline.go (Cleanline)",
+        "internal/draft/steiner.go (steiner)",
+        "internal/draft/cleansvg.go (cleanSVG)"
+      ],
+      "module_ids": [
+        "internal/draft/render.go",
+        "internal/draft/cleanline.go",
+        "internal/draft/steiner.go",
+        "internal/draft/cleansvg.go"
       ]
     }
   ],
