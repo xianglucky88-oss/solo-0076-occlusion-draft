@@ -1,0 +1,29 @@
+{
+  "work_order_id": "WO-RACK-02-INFEASIBLE",
+  "tie_break": "spare-high-priority",
+  "edges": [
+    { "id": "E1", "min": 0, "max": 100 },
+    { "id": "E2", "min": 0, "max": 100 }
+  ],
+  "views": ["V1", "V2"],
+  "parts": [
+    { "id": "A",  "cost": 6, "priority": 1, "requires": [],    "forbidden": false },
+    { "id": "B",  "cost": 8, "priority": 2, "requires": [],    "forbidden": false },
+    { "id": "S",  "cost": 5, "priority": 3, "requires": ["P"], "forbidden": false, "label": "共用挡片，前置P禁拆故S不可拆" },
+    { "id": "P",  "cost": 3, "priority": 4, "requires": [],    "forbidden": true,  "label": "禁拆底板，S绕不过的前置" }
+  ],
+  "occlusions": [
+    { "part": "A", "view": "V1", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+    { "part": "S", "view": "V1", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+
+    { "part": "B", "view": "V2", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+    { "part": "S", "view": "V2", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+
+    { "part": "S", "view": "V1", "edge": "E2", "span": { "lo": 50, "hi": 80 } },
+    { "part": "S", "view": "V2", "edge": "E2", "span": { "lo": 50, "hi": 80 } }
+  ],
+  "lines": [
+    { "id": "L1", "edge": "E1", "lo": 10, "hi": 40, "views": ["V1", "V2"] },
+    { "id": "L2", "edge": "E2", "lo": 50, "hi": 80, "views": ["V1", "V2"] }
+  ]
+}

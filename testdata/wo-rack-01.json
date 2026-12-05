@@ -1,0 +1,31 @@
+{
+  "work_order_id": "WO-RACK-01",
+  "tie_break": "spare-high-priority",
+  "edges": [
+    { "id": "E1", "min": 0, "max": 100, "label": "上层纵梁原边" },
+    { "id": "E2", "min": 0, "max": 100, "label": "下层纵梁原边" }
+  ],
+  "views": ["V1", "V2"],
+  "parts": [
+    { "id": "A",  "cost": 6, "priority": 1, "requires": [],            "label": "V1侧挡片A" },
+    { "id": "B",  "cost": 8, "priority": 2, "requires": [],            "label": "V2侧挡片B" },
+    { "id": "S",  "cost": 5, "priority": 3, "requires": ["P"],         "label": "共用挡片S（两线都挡）" },
+    { "id": "P",  "cost": 3, "priority": 4, "requires": [],            "label": "S的不可绕过前置底板" },
+    { "id": "O",  "cost": 4, "priority": 5, "requires": [],            "label": "同原边叠层挡片O（与S同区间，验证逐件追查）" }
+  ],
+  "occlusions": [
+    { "part": "A", "view": "V1", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+    { "part": "S", "view": "V1", "edge": "E1", "span": { "lo": 25, "hi": 40 } },
+    { "part": "O", "view": "V1", "edge": "E1", "span": { "lo": 25, "hi": 38 } },
+
+    { "part": "B", "view": "V2", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+    { "part": "S", "view": "V2", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+
+    { "part": "S", "view": "V1", "edge": "E2", "span": { "lo": 50, "hi": 80 } },
+    { "part": "B", "view": "V2", "edge": "E2", "span": { "lo": 50, "hi": 80 } }
+  ],
+  "lines": [
+    { "id": "L1", "edge": "E1", "lo": 10, "hi": 40, "views": ["V1", "V2"], "label": "检修线1" },
+    { "id": "L2", "edge": "E2", "lo": 50, "hi": 80, "views": ["V1", "V2"], "label": "检修线2" }
+  ]
+}

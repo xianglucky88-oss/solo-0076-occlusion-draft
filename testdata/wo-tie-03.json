@@ -1,0 +1,19 @@
+{
+  "work_order_id": "WO-TIE-03",
+  "tie_break": "spare-high-priority",
+  "edges": [
+    { "id": "E1", "min": 0, "max": 100 }
+  ],
+  "views": ["V1", "V2"],
+  "parts": [
+    { "id": "D", "cost": 5, "priority": 1, "requires": [], "label": "高优先级挡片，只在V1遮挡" },
+    { "id": "E", "cost": 5, "priority": 2, "requires": [], "label": "低优先级挡片，只在V2遮挡" }
+  ],
+  "occlusions": [
+    { "part": "D", "view": "V1", "edge": "E1", "span": { "lo": 10, "hi": 40 } },
+    { "part": "E", "view": "V2", "edge": "E1", "span": { "lo": 10, "hi": 40 } }
+  ],
+  "lines": [
+    { "id": "L1", "edge": "E1", "lo": 10, "hi": 40, "views": ["V1", "V2"] }
+  ]
+}
